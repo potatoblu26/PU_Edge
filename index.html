@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>PU-Edge — Home</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <div class="header">
+      <div class="logo">
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs><linearGradient id="g3" x1="0" x2="1"><stop offset="0" stop-color="#19d26f"/><stop offset="1" stop-color="#0aa14c"/></linearGradient></defs>
+          <rect x="4" y="8" width="40" height="40" rx="6" fill="url(#g3)"/>
+          <path d="M10 16c6-3 18-3 24 0v18c-6-3-18-3-24 0z" fill="#06331b"/>
+          <path d="M44 18l8 5v12c0 7-8 11-8 11s-8-4-8-11V18z" fill="#0e6b3b"/>
+        </svg>
+        <div>
+          <h1>PU-Edge</h1>
+          <small>Portal · Learning · Community</small>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="canvas-course.html">Canvas</a>
+        <a href="messenger-chats.html">Messenger</a>
+        <a href="facebook-dashboard.html">Facebook</a>
+        <a href="zoom-meetings.html">Meetings</a>
+        <a href="profile.html">Profile</a>
+        <button id="theme-toggle" class="btn" style="padding:8px 12px">Toggle Theme</button>
+      </nav>
+    </div>
+
+    <div class="app-body">
+      <div class="hero" role="region" aria-label="Welcome">
+        <div class="left" id="home-left">
+          <!-- Filled dynamically by main.js based on role -->
+        </div>
+
+        <div class="quick-menu" id="home-quick">
+          <!-- quick cards -->
+        </div>
+      </div>
+
+      <div class="content-grid">
+        <div>
+          <div id="feed" class="card" style="margin-bottom:12px;padding:16px">
+            <!-- feed rendered by main.js -->
+          </div>
+
+          <div class="card">
+            <h4 style="margin:0 0 8px">Canvas snapshot</h4>
+            <div id="canvas-snapshot" style="color:var(--muted)">Quick view of your courses — open Canvas for full view.</div>
+          </div>
+        </div>
+
+        <aside class="side-panel">
+          <h4 style="margin-top:0">Upcoming</h4>
+          <div id="upcoming-list" style="margin-top:8px"></div>
+        </aside>
+      </div>
+    </div>
+
+    <div class="footer">© 2025 PU-Edge. All Rights Reserved.</div>
+  </div>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

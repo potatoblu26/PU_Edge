@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>PU-Edge — Log In</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <div class="header">
+      <div class="logo">
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs><linearGradient id="g2" x1="0" x2="1"><stop offset="0" stop-color="#19d26f"/><stop offset="1" stop-color="#0aa14c"/></linearGradient></defs>
+          <rect x="4" y="8" width="40" height="40" rx="6" fill="url(#g2)"/>
+          <path d="M10 16c6-3 18-3 24 0v18c-6-3-18-3-24 0z" fill="#06331b"/>
+          <path d="M44 18l8 5v12c0 7-8 11-8 11s-8-4-8-11V18z" fill="#0e6b3b"/>
+        </svg>
+        <div>
+          <h1>PU-Edge</h1>
+          <small>Portal · Learning · Community</small>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="signup.html">Create account</a>
+      </nav>
+    </div>
+
+    <div class="app-body">
+      <div style="display:flex;flex-direction:column;align-items:center; width:100%;">
+        <div class="center-card" role="form" aria-labelledby="login-title">
+          <h2 id="login-title">Log In</h2>
+          <p class="lead">Welcome back — sign in to continue</p>
+
+          <form id="login-form" novalidate>
+            <input class="input" name="email" placeholder="Email" type="email" required>
+            <input class="input" name="password" placeholder="Password" type="password" required>
+
+            <label class="row" style="justify-content:flex-start">
+              <input type="checkbox" aria-label="remember me" style="transform:translateY(2px)">
+              <span style="margin-left:6px">Remember me (session-only)</span>
+            </label>
+
+            <button class="btn" type="submit">Log in</button>
+          </form>
+
+          <span class="small-link">New here? <a href="signup.html">Create an account</a></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">© 2025 PU-Edge. All Rights Reserved.</div>
+  </div>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

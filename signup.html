@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>PU-Edge — Sign Up</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <div class="app-shell" role="main">
+    <div class="header">
+      <div class="logo">
+        <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="g" x1="0" x2="1">
+              <stop offset="0" stop-color="#19d26f"/>
+              <stop offset="1" stop-color="#0aa14c"/>
+            </linearGradient>
+          </defs>
+          <rect x="4" y="8" width="40" height="40" rx="6" fill="url(#g)"/>
+          <path d="M10 16c6-3 18-3 24 0v18c-6-3-18-3-24 0z" fill="#06331b"/>
+          <path d="M44 18l8 5v12c0 7-8 11-8 11s-8-4-8-11V18z" fill="#0e6b3b"/>
+        </svg>
+        <div>
+          <h1>PU-Edge</h1>
+          <small>Portal · Learning · Community</small>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Main navigation">
+        <a href="login.html">Log in</a>
+        <a href="index.html">Home</a>
+      </nav>
+    </div>
+
+    <div class="app-body">
+      <div style="display:flex;flex-direction:column;align-items:center; width:100%;">
+        <div class="center-card" role="form" aria-labelledby="signup-title">
+          <h2 id="signup-title">Sign Up</h2>
+          <p class="lead">Create your account. Passwords are hashed locally before storage.</p>
+
+          <form id="signup-form" novalidate>
+<input class="input" name="name" placeholder="Full name" required>
+<input class="input" name="email" placeholder="Email" type="email" required>
+<input class="input" name="phone" placeholder="Mobile phone (E.164, e.g. +63917XXXXXXX)" type="tel" required>
+<input class="input" name="password" placeholder="Password" type="password" required>
+<input class="input" name="confirm" placeholder="Confirm Password" type="password" required>
+
+
+            <label class="row" style="justify-content:flex-start">
+              <input type="checkbox" aria-label="agree terms" style="transform:translateY(2px)" required>
+              <span style="margin-left:6px">I agree with Terms &amp; Conditions</span>
+            </label>
+
+            <button class="btn" type="submit">Sign up</button>
+          </form>
+
+          <span class="small-link">Have an account? <a href="login.html">Log in</a></span>
+        </div>
+
+        <div style="margin-top:26px; text-align:center; width:100%;">
+          <p style="color:var(--muted)">Theme: Green glass aesthetic — toggle at top-right in other pages.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">© 2025 PU-Edge. All Rights Reserved.</div>
+  </div>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

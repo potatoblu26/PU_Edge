@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>PU-Edge — Zoom-Meetings</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="app-shell">
+    <div class="header">
+      <div class="logo"><svg ...></svg><div><h1>PU-Edge</h1><small>Zoom-Meetings</small></div></div>
+      <nav class="nav"><a href="index.html">Home</a><a href="canvas-course.html">Canvas</a><a href="messenger-chats.html">Messenger</a><a href="profile.html">Profile</a></nav>
+    </div>
+
+    <div class="app-body">
+      <div>
+        <h2 style="margin:6px 0 12px">Scheduled Meetings</h2>
+        <div id="zoom-list" class="card"></div>
+        <div style="margin-top:12px">
+          <button id="zoom-create" class="btn">Create Meeting</button>
+        </div>
+      </div>
+
+      <aside class="side-panel">
+        <h4 style="margin-top:0">Meetings</h4>
+        <p style="color:var(--muted)">Join, schedule, or view meeting info</p>
+      </aside>
+    </div>
+
+    <div class="footer">© 2025 PU-Edge. All Rights Reserved.</div>
+  </div>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

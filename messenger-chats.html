@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>PU-Edge — Messenger-Chats</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="app-shell">
+    <div class="header">
+      <div class="logo"><svg ...></svg><div><h1>PU-Edge</h1><small>Messenger-Chats</small></div></div>
+      <nav class="nav"><a href="index.html">Home</a><a href="canvas-course.html">Canvas</a><a href="facebook-dashboard.html">Facebook</a><a href="profile.html">Profile</a></nav>
+    </div>
+
+    <div class="app-body">
+      <div class="card">
+        <h3 style="margin:0 0 8px">Chats — <span id="msgr-username"></span></h3>
+        <div class="chat" style="min-height:320px">
+          <div class="contacts" id="contacts-list">
+            <!-- contacts rendered by JS -->
+          </div>
+
+          <div class="chat-window">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div><strong>General Chat</strong><div style="font-size:12px;color:var(--muted)">Group</div></div>
+              <div style="display:flex;gap:8px">
+                <a class="btn" href="#callModal">Call</a>
+                <a class="btn" href="#videoModal">Video</a>
+              </div>
+            </div>
+
+            <div id="messages-list" class="messages" aria-live="polite"></div>
+
+            <div style="display:flex;gap:8px">
+              <input id="msgr-input" class="input" placeholder="Type a message..." aria-label="Type a message">
+              <button id="msgr-send" class="btn">Send</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="side-panel">
+        <h4 style="margin-top:0">Chat features</h4>
+        <ul style="color:var(--muted);padding-left:18px;margin:8px 0;">
+          <li>One-on-one & group chats (demo)</li>
+          <li>Send messages — saved to local store</li>
+          <li>Voice & video call UI (visual demo)</li>
+        </ul>
+      </aside>
+    </div>
+
+    <div id="callModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="callTitle"><div class="mcard"><h3 id="callTitle">Voice Call</h3><p style="color:var(--muted)">Pretend this is a call UI. (No audio in demo)</p><p><a href="#" class="btn">End Call</a> <a href="#" class="btn">Close</a></p></div></div>
+
+    <div id="videoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="vidTitle"><div class="mcard"><h3 id="vidTitle">Video Call</h3><p style="color:var(--muted)">Pretend this is a video call UI. (Non-functional demo)</p><p><a href="#" class="btn">End Video</a> <a href="#" class="btn">Close</a></p></div></div>
+
+    <div class="footer">© 2025 PU-Edge. All Rights Reserved.</div>
+  </div>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

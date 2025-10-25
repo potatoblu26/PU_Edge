@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>PU-Edge — Profile</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <div class="header">
+      <div class="logo"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="g8" x1="0" x2="1"><stop offset="0" stop-color="#19d26f"/><stop offset="1" stop-color="#0aa14c"/></linearGradient></defs><rect x="4" y="8" width="40" height="40" rx="6" fill="url(#g8)"/></svg><div><h1>PU-Edge</h1><small>Your Profile</small></div></div>
+
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="canvas-course.html">Canvas</a>
+        <a href="messenger-chats.html">Messenger</a>
+        <a href="facebook-dashboard.html">Facebook</a>
+        <a href="zoom-meetings.html">Meetings</a>
+      </nav>
+    </div>
+
+    <div class="app-body">
+      <div>
+        <h2 style="margin:6px 0 12px">Profile</h2>
+        <div class="card">
+          <div style="display:flex;gap:12px;align-items:center">
+            <img id="profile-avatar-preview" class="" src="" alt="avatar" style="width:84px;height:84px;border-radius:12px;background:rgba(255,255,255,0.03);object-fit:cover;display:block">
+            <div>
+              <h3 id="profile-name-h">Your name</h3>
+              <div class="small" id="profile-email">email@example.com</div>
+            </div>
+          </div>
+
+          <div style="margin-top:12px" class="profile-grid">
+            <div class="field">
+              <strong>Name</strong>
+              <input id="profile-name" class="input" />
+            </div>
+
+            <div class="field">
+              <strong>Role</strong>
+              <select id="profile-role" class="input" style="padding:10px">
+                <option>Student</option>
+                <option>Instructor</option>
+                <option>Dean</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <strong>Status</strong>
+              <select id="profile-status" class="input" style="padding:10px">
+                <option value="active">Active</option>
+                <option value="away">Away</option>
+                <option value="busy">Busy</option>
+                <option value="alumni">Alumni</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <strong>Bio</strong>
+              <textarea id="profile-bio" class="input" style="min-height:84px"></textarea>
+            </div>
+
+            <div class="field">
+              <strong>Avatar</strong>
+              <input id="profile-avatar" type="file" accept="image/*" class="input" />
+            </div>
+          </div>
+
+          <div style="margin-top:12px;display:flex;gap:8px">
+            <button id="profile-save" class="btn">Save Profile</button>
+            <button id="profile-logout" class="btn">Log out</button>
+          </div>
+        </div>
+      </div>
+
+      <aside class="side-panel">
+        <h4 style="margin-top:0">Account</h4>
+        <p style="color:var(--muted)">Manage name, role, status, or log out.</p>
+      </aside>
+    </div>
+
+    <div class="footer">© 2025 PU-Edge. All Rights Reserved.</div>
+  </div>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

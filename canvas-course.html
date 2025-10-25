@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>PU-Edge — Canvas-Course</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="app-shell">
+    <div class="header">
+      <div class="logo"><svg ...></svg><div><h1>PU-Edge</h1><small>Canvas-Course</small></div></div>
+      <nav class="nav"><a href="index.html">Home</a><a href="canvas-course.html" aria-current="page">Canvas-Course</a><a href="messenger-chats.html">Messenger-Chats</a><a href="profile.html">Profile</a></nav>
+    </div>
+
+    <div class="app-body">
+      <div style="width:100%">
+        <h2 style="margin:6px 0 12px">Canvas — Course Tools</h2>
+
+        <div class="tabs">
+          <input type="radio" name="tab" id="t1" checked>
+          <label for="t1">Announcements</label>
+          <div class="tab-content">
+            <div style="padding:6px 0">
+              <p><strong>Announcements</strong></p>
+              <p style="color:var(--muted)">No current announcements.</p>
+            </div>
+          </div>
+
+          <input type="radio" name="tab" id="t2">
+          <label for="t2">Courses</label>
+          <div class="tab-content">
+            <div id="course-list" class="card"></div>
+          </div>
+
+          <input type="radio" name="tab" id="t3">
+          <label for="t3">Grades</label>
+          <div class="tab-content">
+            <div style="padding:6px 0">
+              <p style="color:var(--muted)">Grades preview (demo)</p>
+              <button id="canvas-submit-assignment" class="btn">Submit Assignment (demo)</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <aside class="side-panel">
+        <h4 style="margin-top:0">Course Tools</h4>
+        <p style="color:var(--muted)">Quick actions:</p>
+        <a class="btn" href="#">Submit Assignment</a>
+        <a class="btn" href="#">View Syllabus</a>
+        <a class="btn" href="#">Office Hours</a>
+      </aside>
+    </div>
+
+    <div class="footer">© 2025 PU-Edge. All Rights Reserved.</div>
+  </div>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
